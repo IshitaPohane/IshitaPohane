@@ -22,3 +22,22 @@ Talking about Personal Stuffs:
 💬 Ask me about Excel, SQL, Data Analysis;
 
 📫 How to reach me: pohaneishita@gmail.com
+
+
+
+<!--START_SECTION:waka-->
+```### 📊 This Week I Spent My Time On
+
+🚀 Working on my **Gmail to Excel Automation Project**
+
+📩 Fetching email data and attachments from Gmail using Google Apps Script.
+
+📑 Extracting and organizing email data in Excel.
+
+⚙️ Using **Power Query** to clean, transform and append email data.
+
+🔄 Exploring ways to automate data updates and reporting.
+
+💡 Learning how to turn raw email data into structured and useful information.
+```
+<!--END_SECTION:waka-->
