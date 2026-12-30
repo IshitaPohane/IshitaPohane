@@ -1,7 +1,7 @@
 All About Me
 
 
-# Hi there! I'm [Ishita Pohane](https://www.linkedin.com/in/ishita-pohane-580bb7302/)👋
+Hi there! I'm [Ishita Pohane](https://www.linkedin.com/in/ishita-pohane-580bb7302/)👋
 
 **Happy to see you here!**
 
