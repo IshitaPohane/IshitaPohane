@@ -3,7 +3,7 @@ All About Me
 
 # Hi there! I'm [Ishita Pohane](https://www.linkedin.com/in/ishita-pohane-580bb7302/)👋
 
-Happy to see you here!
+**Happy to see you here!**
 Meet me, I am Ishita Pohane. B.TECH Computer Engineering student with a strong interest in Data Analytics. I am currently developing my skills in Excel, Power Query, Power BI, SQL and Python, and I enjoy transforming raw data into meaningful insights. I am passionate about building interactive dashboards and solving real-world problems through data-driven decision-making.
 
 Talking about Personal Stuffs:
