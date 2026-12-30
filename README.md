@@ -1,16 +1,33 @@
 Hi there 👋
+# Hi there! 👋 I'm Ishita Pohane
 
-<!--
-**IshitaPohane/IshitaPohane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year Computer Engineering Student
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+I'm a Computer Engineering student passionate about Data Analytics and turning raw data into meaningful insights.
+
+I enjoy working with data, creating dashboards, and exploring new technologies.
+
+### Skills
+- Microsoft Excel
+- Power Query
+- Power BI
+- SQL
+- Python (Learning)
+
+### Projects
+- Swiggy Sales Dashboard
+- Super Store Sales Dashboard
+- Gmail to Excel Automation
+- Toxic Comments Detection
+
+### Currently Learning
+- SQL
+- Python for Data Analytics
+- Data Visualization
+
+### Connect with Me
+- LinkedIn: [Add your LinkedIn URL]
+- GitHub: [Your GitHub Profile]
