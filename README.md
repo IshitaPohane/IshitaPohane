@@ -24,7 +24,7 @@ Talking about Personal Stuffs:
 📫 How to reach me: pohaneishita@gmail.com
 
 
-📊 This Week I Spent My Time On
+📊 This Week I Spent My Time On:
 <!--START_SECTION:waka-->
 ```### 📊 This Week I Spent My Time On
 
