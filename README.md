@@ -1,33 +1,19 @@
-Hi there 👋
-# Hi there! 👋 I'm Ishita Pohane
+All About Me
 
-🎓 Final Year Computer Engineering Student
 
-📊 Aspiring Data Analyst
+# Hi there! I'm [Ishita Pohane](https://www.linkedin.com/in/ishita-pohane-580bb7302/)👋
 
-### About Me
-I'm a Computer Engineering student passionate about Data Analytics and turning raw data into meaningful insights.
+**Happy to see you here!**
+Meet me, I am Ishita Pohane. B.TECH Computer Engineering student with a strong interest in Data Analytics. I am currently developing my skills in Excel, Power Query, Power BI, SQL and Python, and I enjoy transforming raw data into meaningful insights. I am passionate about building interactive dashboards and solving real-world problems through data-driven decision-making.
 
-I enjoy working with data, creating dashboards, and exploring new technologies.
+Talking about Personal Stuffs:
 
-### Skills
-- Microsoft Excel
-- Power Query
-- Power BI
-- SQL
-- Python (Learning)
+👨🏻‍💻 I’m currently a B.TECH CE student;
 
-### Projects
-- Swiggy Sales Dashboard
-- Super Store Sales Dashboard
-- Gmail to Excel Automation
-- Toxic Comments Detection
+📊 I’m learning Data Analytics (Excel, Power BI, SQL, Python);
 
-### Currently Learning
-- SQL
-- Python for Data Analytics
-- Data Visualization
+🚀 I’m building real-world data projects;
 
-### Connect with Me
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: [Your GitHub Profile]
+💬 Ask me about Excel, SQL, Data Analysis;
+
+📫 How to reach me: pohaneishita@gmail.com
